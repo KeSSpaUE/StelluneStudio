@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beyond Reality — Stellune Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* Дополнительные стили для детальной страницы, если нужно */
+        .game-detail {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        .game-detail h2 {
+            margin-top: 40px;
+            border-bottom: 2px solid #3b82f6;
+            padding-bottom: 10px;
+        }
+        .character-grid, .enemy-grid, .weapon-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .character-card, .enemy-card, .weapon-card {
+            background: #1f2937;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+        .character-card h4, .enemy-card h4, .weapon-card h4 {
+            margin-top: 0;
+            color: #fbbf24;
+        }
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #3b82f6;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .back-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo">STELLUNE STUDIO</div>
+        <ul>
+            <li><a href="index.html#projects">Проекты</a></li>
+            <li><a href="index.html#contact">Контакты</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="game-detail">
+    <a class="back-link" href="index.html">← Назад к проектам</a>
+    
+    <h1>Beyond Reality</h1>
+    <p style="font-size:1.1rem; line-height:1.6;">
+        Тактический шутер от первого лица с элементами научной фантастики и альтернативной истории. 
+        Пять бойцов спецподразделения «Рудиус» проваливаются в пространственно-временную аномалию 
+        и оказываются в искажённом прошлом, где привычные законы реальности переписаны жестокими режимами.
+    </p>
+    <p><strong>Жанр:</strong> тактический FPS / сюжетный шутер</p>
+    <p><strong>Платформы:</strong> ПК (Steam, Epic Games Store)</p>
+    <p><strong>Дата выхода:</strong> 2026</p>
+    <p><strong>Ведущий продюсер:</strong> KeSSpa</p>
+    <p><strong>Текущая команда:</strong> 2 человека</p>
+
+    <!-- Персонажи -->
+    <h2>Персонажи (Отряд «Рудиус»)</h2>
+    <div class="character-grid">
+        <div class="character-card">
+            <h4>Командир «Хаски»</h4>
+            <p><strong>Роль:</strong> Лидер, снайперская поддержка</p>
+            <p>Опытный ветеран с холодным расчётом. Вооружён крупнокалиберной винтовкой и тактическим планшетом для координации отряда.</p>
+        </div>
+        <div class="character-card">
+            <h4>Штурмовик «Гроза»</h4>
+            <p><strong>Роль:</strong> Авангард, подавление огнём</p>
+            <p>Носит тяжёлый бронекостюм и штуртовой дробовик. Специализируется на прорыве укреплений и ближнем бою.</p>
+        </div>
+        <div class="character-card">
+            <h4>Инженер «Механик»</h4>
+            <p><strong>Роль:</strong> Ремонт, взлом, турели</p>
+            <p>Умеет чинить технику, открывать запертые двери и устанавливать автоматические турели. В бою использует пистолет-пулемёт.</p>
+        </div>
+        <div class="character-card">
+            <h4>Медик «Айболит»</h4>
+            <p><strong>Роль:</strong> Лечение, полевая поддержка</p>
+            <p>Носит портативный дефибриллятор и набор стимуляторов. Вооружён лёгким карабином с подствольным дроном-наблюдателем.</p>
+        </div>
+        <div class="character-card">
+            <h4>Разведчик «Призрак»</h4>
+            <p><strong>Роль:</strong> Скрытность, разведка, маркировка целей</p>
